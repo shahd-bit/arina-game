@@ -1,0 +1,562 @@
+
+:root {
+  --main-color: #cbfe1c;   
+  --secondary-color: #0b0e13; 
+  --accent-color: #1e2939;   
+  --text-color: #fff;
+  --text-secondary: #bdbdbd;
+  --highlight-color: #ccff00;
+  --background-color: #101726;
+}
+
+body,
+h1,h2,h3,h4,h5,h6,p,a,span,div {
+  font-family: 'Chakra Petch', sans-serif !important;
+  color: var(--text-color);
+  margin: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0 auto;
+  background-color: var(--background-color);
+}
+.navbar {
+  height: 80px; /* لو عندك رقم ثابت */
+}
+#hero {
+  padding-top: 80px;
+}
+
+.hero {
+  background: url('../imege/hero-bg.jpg') center/cover no-repeat;
+  background-attachment: fixed;
+  position: relative;
+}
+.nav-link.active {
+  color: var(--main-color) !important; 
+  font-weight: bold;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.893);
+  z-index: 1;
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+.hero h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+}
+
+.hero h1 span {
+  color: var(--highlight-color);
+}
+
+.hero p {
+  color: var(--text-secondary);
+  max-width: 500px;
+}
+
+.hero img {
+  border: 3px solid var(--highlight-color);
+  border-radius: 15px;
+}
+
+.btn-primary {
+  background-color: var(--main-color);
+  border: none;
+  color: #000;
+  font-weight: 600;
+}
+
+.btn-outline-light {
+  border-color: var(--main-color);
+  color: #000;
+  background-color: var(--main-color);
+  font-weight: 600;
+}
+
+.btn-outline-light:hover {
+  background-color: #b5e005;
+  color: #000;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  color: var(--text-color);
+  transition: 0.3s;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: var(--main-color);
+}
+
+.navbar-dark .navbar-brand {
+  color: var(--text-color);
+}
+
+.navbar-dark .navbar-brand:hover {
+  color: var(--main-color);
+}
+
+i {
+  color: var(--main-color);
+  width: 50px;
+  height: 50px;
+}
+
+.item-one {
+  color: var(--main-color);
+}
+
+.carousel .card img {
+  height: auto;
+  object-fit: cover;
+  border-radius: 1rem;
+  margin: 0 auto;
+}
+
+.carousel .card {
+  background-color: var(--secondary-color);
+  height: auto;
+  border-radius: 1rem;
+  overflow: hidden;
+  margin: 0 5px;
+}
+
+#carouselExampleIndicators {
+  background-color: var(--secondary-color);
+  padding: 20px 0;
+}
+
+.carousel-item {
+  background-color: var(--secondary-color);
+  padding: 20px;
+}
+
+.carousel .card-group {
+  background-color: transparent;
+}
+
+.card img {
+  position: relative;
+  border: 2px solid transparent;
+  border-radius: 0.75rem;
+  transition: all 0.3s ease;
+}
+
+.card img:hover {
+  border: 2px solid var(--main-color);
+  filter: brightness(0.7);
+}
+
+.img-wrapper {
+  position: relative;
+  display: inline-block;
+  width: 75%;
+}
+
+.img-wrapper {
+  position: relative;
+}
+
+.img-wrapper img {
+  position: relative;
+  z-index: 1;
+}
+
+.hover-box {
+  position: absolute;
+  z-index: 2; /* أعلى من الصورة */
+}
+.hover-box {
+  z-index: 10;
+}
+
+.hover-box {
+  position: absolute;
+  bottom: 0px;
+  left: 30%;
+  transform: translateX(-50%);
+  width: 50%;
+  padding: 10px;
+  border-radius: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.img-wrapper:hover .hover-box {
+  opacity: 1;
+}
+
+.hover-text {
+  color: black;
+  font-weight: 600;
+  font-size: 1rem;
+  opacity: 1;
+  z-index: 3;
+}
+
+.hover-icons i {
+  color: var(--highlight-color);
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.hover-icons-top {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.img-wrapper:hover .hover-icons-top {
+  opacity: 1;
+}
+
+.hover-icons-top i {
+  color: var(--highlight-color);
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.hover-icons-top i:hover {
+  transform: scale(1.2);
+}
+
+.custom-controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.btn-carousel {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid var(--main-color);
+  background-color: var(--secondary-color);
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: var(--main-color);
+  transition: 0.3s;
+}
+
+.btn-carousel:hover {
+  background-color: var(--secondary-color);
+  color: #fff;
+}
+
+#carouselExampleIndicators h2 {
+  color: var(--highlight-color);
+}
+
+.game-card {
+  background-color: #141618;
+  border-radius: 1rem;
+  padding: 3rem 1rem;
+  text-align: center;
+  transition: 0.3s ease;
+  position: relative;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.game-card .icon {
+  display: inline-block;
+  background-color: #1b2330;
+  color: var(--main-color);
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  transition: 0.3s ease;
+}
+
+.game-card:hover {
+  border-color: var(--main-color);
+}
+
+.game-card::before,
+.game-card::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  transition: all 0.3s;
+  opacity: 0;
+}
+
+.game-card:hover::before {
+  top: 10px;
+  left: 10px;
+  border-width: 15px 15px 0 0;
+  border-color: var(--main-color) transparent transparent transparent;
+  opacity: 1;
+}
+
+.game-card:hover::after {
+  bottom: 10px;
+  right: 10px;
+  border-width: 0 0 15px 15px;
+  border-color: transparent transparent var(--main-color) transparent;
+  opacity: 1;
+}
+
+.game-card p {
+  font-weight: bold;
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+#cards-section {
+  background-color: var(--secondary-color);
+  padding: 20px 0;
+}
+
+#cards-section .header span,
+#cards-section .header h2 {
+  color: var(--main-color);
+}
+
+.scroll-row {
+  display: flex;
+  overflow: hidden;
+  white-space: nowrap;
+  gap: 40px;
+}
+
+.scroll-row img {
+  width: 100px;
+  flex-shrink: 0;
+  animation: scroll 5s linear infinite;
+}
+
+.scroll-row.reverse img {
+  animation-direction: reverse;
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+
+.scroll-row-section {
+  background: radial-gradient(ellipse, #b5e005 0%, var(--secondary-color) 40%);
+  padding: 20px 0;
+}
+
+
+.coach-card {
+  overflow: hidden;
+  position: relative;
+  border-radius: 12px;
+}
+
+.coach-card img {
+  filter: brightness(70%);
+  position: relative;
+
+}
+.coach-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.coach-card img {
+  width: 100%;
+  display: block;
+  filter: grayscale(100%);
+  transition: 0.6s ease;
+  transform: translateY(0);
+}
+
+.coach-card:hover img {
+  filter: grayscale(0%);
+  transform: translateY(-15px);
+}
+
+.coach-info {
+  position: absolute;
+  left: 20px;
+  bottom: 20px;
+  z-index: 10;
+}
+#team-section{
+    background-color: var(--secondary-color);
+}
+.side-text {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  writing-mode: vertical-rl;
+  font-weight: 700;
+  opacity: 0.8;
+  z-index: 10;
+  color: white;
+}
+
+.coach-info {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+}
+
+.side-text {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  opacity: 0.7;
+  letter-spacing: 2px;
+  font-weight: 600;
+  color: white;
+  z-index: 3;
+}
+
+footer a i {
+  transition: color 0.3s;
+}
+
+.contact-card {
+  background-color: var(--accent-color);
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 15px;
+}
+
+.contact-card i {
+  background-color: var(--main-color);
+  color: #000;
+  width: 60px;
+  border-radius: 50%;
+  padding: 10px;
+  font-size: 20px;
+  margin-right: 15px;
+}
+
+.my-3-custom {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+
+.join-community {
+  background: linear-gradient(90deg, var(--main-color), #00ff7f);
+  color: #000;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+}
+
+.join-community i {
+  background-color: var(--accent-color);
+  color: #fff;
+  border-radius: 50%;
+  padding: 10px;
+  margin: 5px;
+  width: 50px;
+  align-content: center;
+}
+
+.btn-send {
+  background-color: var(--main-color);
+  color: #000;
+  font-weight: bold;
+}
+
+.btn-send:hover {
+  background-color: #a4f300;
+}
+
+.form-control,
+.form-select,
+.form-check-input {
+  background-color: var(--accent-color);
+  color: #fff;
+  border: 1px solid #333;
+}
+
+.form-control::placeholder {
+  color: #888;
+}
+
+.form-section {
+  background-color: var(--background-color);
+}
+
+footer a:hover {
+  color: var(--main-color) !important;
+}
+
+.my-3 {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+.img-wrapper {
+  position: relative;
+  width: 100%; /* مهم */
+  overflow: hidden;
+  border-radius: 0.75rem;
+}
+
+.img-wrapper img {
+  width: 100%;
+  display: block;
+  transition: 0.4s;
+}
+
+/* overlay
+.hover-box {
+  position: absolute;
+  bottom: 0;
+  left: 0; /* بدل 30% */
+  width: 100%; /* بدل 50% */
+  height: 100%;
+  padding: 15px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  opacity: 0;
+  transition: 0.4s;
+  background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+} */
+
+/* النص */
+.hover-text {
+  color: #fff; /* بدل أسود عشان يبقى واضح */
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-align: center;
+}
+/* 
+hover
+.img-wrapper:hover .hover-box {
+  opacity: 1;
+}
+
+.img-wrapper:hover img {
+  transform: scale(1.1);
+} */
